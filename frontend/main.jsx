@@ -68,7 +68,7 @@ function App() {
   return (
     <main>
       <header>
-        <span>Project 23</span>
+        <span>URL shortner</span>
         <a href="/docs">API docs</a>
       </header>
       <section aria-labelledby="title">

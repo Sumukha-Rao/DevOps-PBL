@@ -1,6 +1,6 @@
 /* Two colours only: ink and paper. Dark mode swaps them. */
 :root {
-  --ink: #141410;
+  --ink: #141414;
   --paper: #f2f0eb;
   --sans: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
